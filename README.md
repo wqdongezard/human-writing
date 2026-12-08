@@ -34,7 +34,7 @@
 克隆或复制到你的 agent skills 目录即可，技能本身不依赖任何运行时：
 
 ```bash
-git clone https://github.com/<owner>/human-writing.git ~/.agents/skills/human-writing
+git clone https://github.com/wqdongezard/human-writing.git ~/.agents/skills/human-writing
 ```
 
 也支持项目级安装：放进仓库的 `.agents/skills/human-writing/`，只在该项目内生效。
