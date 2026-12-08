@@ -1,0 +1,4 @@
+interface:
+  display_name: "Human Writing"
+  short_description: "Remove defensive caveats, jargon stacking, and AI-ese to write clear, human-readable prose"
+  default_prompt: "Use $human-writing to write or revise this text so it is direct, concrete, free of unnecessary caveats and jargon stacking, and natural for humans to read."
